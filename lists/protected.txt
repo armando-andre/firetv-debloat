@@ -1,0 +1,18 @@
+# Protected list: telemetry packages Fire OS refuses to disable, uninstall or
+# force-stop ("Cannot disable a protected package"). Without root, the most
+# that can be done is denying them background execution and wakelocks
+# (app-ops RUN_IN_BACKGROUND / WAKE_LOCK = ignore). Blocking their servers with
+# ./privacy.sh (Private DNS) cuts off what they collect.
+
+com.amazon.device.crashmanager          # Reads system logs, uploads crash reports
+com.amazon.device.metrics               # Metrics receiver
+com.fireos.usagestats.proxy             # Shares app-usage statistics with Amazon
+com.amazon.ftvads.deeplinking           # Opens the target app when a home-screen ad is clicked
+com.amazon.diode                        # Analytics/diagnostics (AnalysisService)
+com.amazon.adep                         # Diagnostics and event pipeline
+com.amazon.tv.csapp                     # Customer-service app
+
+# Deliberately NOT touched:
+# com.amazon.device.logmanager  - uploads device logs, but runs as the core
+#   system user (android.uid.system); app-ops on that UID would affect the OS.
+#   Private DNS blocks its uploads instead.

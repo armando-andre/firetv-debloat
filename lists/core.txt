@@ -1,0 +1,46 @@
+# Core list: ads, telemetry and promotional bloat.
+# Safe for everyone. Nothing here is needed to watch TV, use apps, Alexa,
+# antenna Live TV, HDMI inputs, casting/AirPlay or system updates.
+# Format: package  # what it does
+# See docs/PACKAGES.md for details and evidence.
+
+# --- Ads & tracking ---
+com.amazon.tv.acr                       # Automatic Content Recognition: identifies what is on screen (incl. HDMI) for ad targeting
+com.amazon.hybridadidservice            # Advertising ID service
+com.amazon.kso.blackbird                # "Special offers" / sponsored ads
+com.amazon.sneakpeek                    # Sponsored previews on the home screen
+com.amazon.media.recommendations        # Recommendation feed for home-screen rows
+com.amazon.tv.democontent.provider      # Store demo content
+
+# --- Telemetry & analytics ---
+com.amazon.ceviche                      # Event-tracking pipeline (TrackEventsContentProvider)
+com.amazon.tv.fw.metrics                # Firmware metrics
+com.amazon.wirelessmetrics.service      # Wi-Fi metrics
+com.amazon.dp.logger                    # Device logger
+com.amazon.neo.minerva.logcat           # Minerva metrics logcat collector
+com.amazon.perfc                        # Performance collector
+com.amazon.tv.developer.dataservice     # Developer data service
+
+# --- Privacy ---
+com.amazon.wifilocker                   # Uploads your Wi-Fi passwords to your Amazon account
+
+# --- Shopping & promos ---
+com.amazon.shoptv.client                # Shopping
+com.amazon.shoptv.firetv.client         # Shopping
+com.amazon.minitv.android.app           # Amazon miniTV
+com.amazon.gamehub                      # Game Hub
+com.amazon.a4b.mcc                      # Alexa for Business (Zoom meetings)
+com.amazon.ods.kindleconnect            # Kindle/marketplace notifications
+
+# --- Tutorials & setup leftovers ---
+com.amazon.tmm.tutorial                 # Tutorial
+com.amazon.storm.lightning.tutorial     # Tutorial
+com.amazon.tv.releasenotes              # "What's new" release notes
+com.amazon.tv.easyupgrade               # Migration wizard from an older Fire TV
+
+# --- Unused Android services on a TV ---
+com.android.bips                        # Printing
+com.android.printspooler                # Printing
+com.android.traceur                     # System tracing
+com.android.bluetoothmidiservice        # Bluetooth MIDI
+com.android.wallpaperbackup             # Wallpaper backup

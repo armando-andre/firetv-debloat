@@ -1,0 +1,14 @@
+# Copy to config.local (git-ignored) to avoid typing options every time.
+
+# Your TV's IP address (Settings > Device & Software (or My Fire TV) > About > Network)
+#FIRETV_HOST=192.168.1.50
+
+# Path to adb, if it is not on your PATH
+#ADB=$HOME/platform-tools/adb
+
+# Also disable lists/optional.txt on every debloat.sh run (1 = yes)
+#DEBLOAT_OPTIONAL=0
+
+# DNS-over-TLS server used by privacy.sh, and animation speed
+#PRIVATE_DNS=dns.adguard-dns.com
+#ANIMATION_SCALE=0.5

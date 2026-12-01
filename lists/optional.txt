@@ -1,0 +1,11 @@
+# Optional list: features some people use. Only disabled with --optional
+# (or DEBLOAT_OPTIONAL=1). Comment out any line for a feature you want to keep.
+
+com.amazon.tahoe                        # Amazon Kids (FreeTime) profiles
+com.amazon.cloud9                       # Silk web browser (also pushes "Peek" cards to the home screen)
+com.amazon.hedwig                       # Fire TV Channels: free ad-supported channels in the Live tab, and the "News" tile
+com.amazon.franktvinput                 # Streaming live channels in the Live tab (has its own log uploader). Antenna TV is not affected
+com.amazon.whisperjoin.middleware.np    # Frustration-Free Setup: shares your Wi-Fi credentials to set up other Amazon devices
+com.ivona.orchestrator                  # Text-to-speech voices for the VoiceView screen reader (Alexa does not use these)
+com.ivona.tts.oem                       # Text-to-speech voices for VoiceView
+com.svox.pico                           # Pico text-to-speech

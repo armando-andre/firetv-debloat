@@ -1,0 +1,4 @@
+# Personal, device-specific data
+config.local
+backups/
+*.log
