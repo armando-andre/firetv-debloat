@@ -90,4 +90,4 @@ These look like bloat but are needed, or disabling them breaks something people 
 
 `com.amazon.spiderpork` (home-screen content cards), `com.amazon.aca`
 (about 30 MB RAM; package recency + authentication sync), `com.amazon.katoch`,
-`com.amazon.naatyam`. Contributions welcome. Test before adding them to a list.
+`com.amazon.naatyam`.
